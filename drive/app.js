@@ -251,7 +251,7 @@ function startDrive() {
   const every = setInterval(() => {
     if (document.hidden || warm < 6) return; const t = performance.now() - t0, fresh = fix && performance.now() - fixAt < 2500, c = here();
     d.samples.push([Math.round(t), fresh ? +fix.p[0].toFixed(6) : null, fresh ? +fix.p[1].toFixed(6) : null, now.rate, Math.round(now.rtt), +now.loss.toFixed(2), c, fix && fix.speed ? +fix.speed.toFixed(1) : 0, now.per]);
-    sum += c; text("#sofar", Math.round(sum / d.samples.length)); if (s.scene.world && aim) road = roadAt(s.scene.world, aim[0], aim[1], 9); text("#road", road || (fix ? "Driving" : "")); text("#far", length(dist)); $("#note").textContent = gps || (lock || simulate || d.samples.length > 12 ? "" : "Keep this screen on while you drive"); $("#note").hidden = !$("#note").textContent;
+    sum += c; text("#sofar", Math.round(sum / d.samples.length)); if (s.scene.world && aim) road = roadAt(s.scene.world, aim[0], aim[1], 14); text("#road", road || (fix ? "Driving" : "")); text("#far", length(dist)); $("#note").textContent = gps || (lock || simulate || d.samples.length > 12 ? "" : "Keep this screen on while you drive"); $("#note").hidden = !$("#note").textContent;
     if (d.samples.length % 4 === 0) s.scene.tint(W.slice(-200));
     if (d.samples.length - saved >= 15) { saved = d.samples.length; save({ ...d }); }
   }, 1000);
