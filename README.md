@@ -13,3 +13,8 @@ Notes:
 - Measures HTTPS round-trip time (includes a little TLS/HTTP overhead), not raw ICMP ping.
 - Measures latency and loss, not bandwidth.
 - "Max speed" refresh fires the next probe as soon as the last returns.
+
+## Blipscope Drive
+
+[`drive/`](drive/) is a second app: it scores your internet along a drive and shows the route as a 3D map.
+**Live:** https://badrian404.github.io/blipscope/drive/
