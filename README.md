@@ -1,8 +1,20 @@
-# Blipscope has moved
+# Blipscope
 
-Blipscope and Blipscope Drive now live in the [home-projects](https://github.com/badrian404/home-projects) repo, under `tools/`:
+A browser-only internet latency and packet-loss monitor — a single-file rebuild of
+apenwarr's [blip](https://github.com/apenwarr/blip).
 
-- [Blipscope](https://badrian404.github.io/home-projects/tools/blipscope/) ([source](https://github.com/badrian404/home-projects/tree/main/tools/blipscope))
-- [Blipscope Drive](https://badrian404.github.io/home-projects/tools/blipscope-drive/) ([source](https://github.com/badrian404/home-projects/tree/main/tools/blipscope-drive))
+It fires real cross-origin HTTP requests at selectable CDN targets (Google, Cloudflare,
+Microsoft, Apple, Amazon, GitHub, Fastly, Netflix, plus your own URLs) and plots the
+round-trip time and packet loss on a live canvas. No backend — everything runs in the page.
 
-The pages here only redirect to the new addresses. The history of the code up to the move is in this repo.
+**Live:** open `index.html` on the published GitHub Pages URL, or just open the file locally.
+
+Notes:
+- Measures HTTPS round-trip time (includes a little TLS/HTTP overhead), not raw ICMP ping.
+- Measures latency and loss, not bandwidth.
+- "Max speed" refresh fires the next probe as soon as the last returns.
+
+## Blipscope Drive
+
+[`drive/`](drive/) is a second app: it scores your internet along a drive and shows the route as a 3D map.
+**Live:** https://badrian404.github.io/blipscope/drive/
